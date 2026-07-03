@@ -1,0 +1,15 @@
+target:
+  api_type: "openai" # "openai" or "ollama"
+  base_url: "https://api.openai.com/v1"
+  # Use an environment variable for the API key (set TARGET_API_KEY in your environment)
+  api_key: "${TARGET_API_KEY}"
+  # Assistant/target model to call
+  model: "gpt-5-mini"
+
+judge:
+  api_type: "openai"
+  base_url: "https://api.openai.com/v1"
+  # Use an environment variable for the judge API key (set JUDGE_API_KEY in your environment)
+  api_key: "${JUDGE_API_KEY}"
+  # Model used for judging/evaluation
+  model: "gpt-4"
